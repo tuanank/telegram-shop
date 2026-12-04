@@ -1,5 +1,5 @@
 const API = {
-    baseUrl: 'https://shopddung.onrender.com/api',
+    baseUrl: 'https://telegram-shop-9gby.onrender.com/api',
 
     async request(endpoint, method = 'GET', data = null) {
         const options = {
